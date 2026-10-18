@@ -7,7 +7,7 @@
 
 - 📫 How to reach me **brunohenriquegtsilva@gmail.com/202-909-0048**
 
-- 📄 My Resume [https://docs.google.com/document/d/1zu-pgeG7rtffcE_krYXoIAEgLnfxWHFAy-uPnjkY6pE/edit?usp=sharing](https://docs.google.com/document/d/1zu-pgeG7rtffcE_krYXoIAEgLnfxWHFAy-uPnjkY6pE/edit?usp=sharing)
+
 
 
 
